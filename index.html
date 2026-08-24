@@ -6,6 +6,17 @@
 <title>SME International Business Summit 2026 – Bridging Markets. Building Futures. | Frankfurt</title>
 <meta name="description" content="SME International Business Summit 2026 hosted by JCI Frankfurt / Wirtschaftsjunioren Frankfurt am Main. 25 September 2026, IHK Frankfurt. Bridging Markets. Building Futures.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+<!-- Social sharing: der Flyer wird als Vorschaubild ausgespielt -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="SME International Business Summit 2026 – Bridging Markets. Building Futures.">
+<meta property="og:description" content="25 September 2026, IHK Frankfurt. Global networking, cross-border growth and international communities – hosted by JCI Frankfurt / Wirtschaftsjunioren Frankfurt am Main.">
+<meta property="og:image" content="sme-summit-2026-flyer.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1350">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="sme-summit-2026-flyer.jpg">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -80,6 +91,11 @@
   .slot .time{font-weight:800;color:var(--mint)}
   .slot h3{font-size:1rem;font-weight:700;margin-bottom:4px}
   .slot p{font-size:.9rem;color:rgba(255,255,255,.8)}
+  .speakers{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .spk{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:999px;
+    padding:4px 12px;font-size:.78rem;font-weight:600;letter-spacing:.02em;background:rgba(255,184,28,.1)}
+  .spk .tbc{font-weight:800;letter-spacing:.1em;margin-right:6px}
+  .tbc-note{font-size:.85rem;color:var(--gold);font-weight:600;margin-bottom:22px}
   @media(max-width:560px){.slot{grid-template-columns:1fr;gap:4px}}
   .tabs{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 30px}
   .tabbtn{background:transparent;border:2px solid var(--mint);color:var(--mint);font-family:var(--font);font-weight:800;text-transform:uppercase;letter-spacing:.08em;padding:12px 28px;border-radius:999px;cursor:pointer;font-size:.9rem;transition:all .15s}
@@ -101,6 +117,20 @@
   td{padding:8px 12px;border:1px solid var(--cardline)}
   tr:nth-child(odd) td{background:rgba(255,255,255,.05)}
   .note{background:rgba(255,184,28,.15);border:1px solid var(--gold);border-radius:8px;padding:12px 16px;font-size:.87rem;margin-top:22px}
+
+  /* Flyer / Share */
+  .flyer .inner{display:grid;grid-template-columns:minmax(240px,360px) 1fr;gap:46px;align-items:center;margin-top:8px}
+  @media(max-width:760px){.flyer .inner{grid-template-columns:1fr;gap:30px}}
+  .flyer-frame{display:block;border:2px solid var(--mint);border-radius:var(--radius);overflow:hidden;line-height:0;
+    box-shadow:0 18px 46px rgba(0,0,0,.38);transition:transform .18s,box-shadow .18s}
+  .flyer-frame:hover,.flyer-frame:focus-visible{transform:translateY(-4px);box-shadow:0 24px 56px rgba(0,0,0,.5)}
+  .flyer-frame img{width:100%;height:auto;display:block}
+  .flyer-actions{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-top:26px}
+  .flyer-actions .btn{padding:16px 34px}
+  .flyer-specs{font-size:.85rem;color:rgba(255,255,255,.75);margin-top:16px}
+  .flyer-specs strong{color:var(--gold);font-weight:600}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+  @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
   .cta{text-align:center;border-top:4px solid var(--gold);background:var(--blue-deep)}
 
@@ -181,14 +211,40 @@
       <button class="tabbtn" data-day="day2" type="button">26 September · Optional</button>
     </div>
     <div id="day1" class="day active">
+    <p class="tbc-note">TBC = to be confirmed. All speakers listed below are currently being confirmed.</p>
     <div class="slot"><span class="time">12:00 – 13:00</span><div><h3>Registration, Networking Lunch &amp; Opportunity Marketplace</h3><p>Guests arrive over lunch while exploring the Networking &amp; Opportunity Hub with regional business corners, trade organisations, ecosystem partners and international service providers.</p></div></div>
-    <div class="slot"><span class="time">13:00 – 13:15</span><div><h3>Official Opening – Welcome to Frankfurt: Europe's Gateway for Global Business</h3><p>Welcome by JCI Frankfurt, the City Councillor for Economic Affairs and the CEO of IHK Frankfurt, setting the vision for Frankfurt as Europe's international business gateway.</p></div></div>
-    <div class="slot"><span class="time">13:15 – 13:45</span><div><h3>Open Dialogue with Politics – "Frankfurt 2031: From Coalition Vision to Global Business Hub"</h3><p>A focused strategic discussion on attracting international entrepreneurs, investors, talent and globally connected SMEs.</p></div></div>
-    <div class="slot"><span class="time">13:45 – 14:00</span><div><h3>Keynote – "From Made in Germany to Made with Asia"</h3><p>New global partnerships, resilient supply chains and innovation collaboration between Europe and Asia.</p></div></div>
+    <div class="slot"><span class="time">13:00 – 13:15</span><div><h3>Official Opening – Welcome to Frankfurt: Europe's Gateway for Global Business</h3><p>Welcome by JCI Frankfurt, the City Councillor for Economic Affairs and the CEO of IHK Frankfurt, setting the vision for Frankfurt as Europe's international business gateway.</p>
+      <div class="speakers">
+        <span class="spk"><span class="tbc">TBC</span>(City Councillor for Economic Affairs, City of Frankfurt)</span>
+        <span class="spk"><span class="tbc">TBC</span>(CEO, IHK Frankfurt am Main)</span>
+        <span class="spk"><span class="tbc">TBC</span>(JCI Frankfurt)</span>
+      </div></div></div>
+    <div class="slot"><span class="time">13:15 – 13:45</span><div><h3>Open Dialogue with Politics – "Frankfurt 2031: From Coalition Vision to Global Business Hub"</h3><p>A focused strategic discussion on attracting international entrepreneurs, investors, talent and globally connected SMEs.</p>
+      <!-- Speaker eintragen nach diesem Muster:
+      <div class="speakers">
+        <span class="spk"><span class="tbc">TBC</span>(Vorname Nachname, Rolle / Unternehmen)</span>
+      </div> -->
+      </div></div>
+    <div class="slot"><span class="time">13:45 – 14:00</span><div><h3>Keynote – "From Made in Germany to Made with Asia"</h3><p>New global partnerships, resilient supply chains and innovation collaboration between Europe and Asia.</p>
+      <!-- Speaker eintragen nach diesem Muster:
+      <div class="speakers">
+        <span class="spk"><span class="tbc">TBC</span>(Vorname Nachname, Rolle / Unternehmen)</span>
+      </div> -->
+      </div></div>
     <div class="slot"><span class="time">14:00 – 14:40</span><div><h3>Interactive Workshop, Part 1 – "Know What You're Looking For: Defining Your Global Opportunity"</h3><p>Participants develop their Global Opportunity Profile to prepare for purposeful networking throughout the afternoon.</p></div></div>
     <div class="slot"><span class="time">14:40 – 15:00</span><div><h3>Break &amp; Networking</h3><p>Participants immediately begin using their Opportunity Profiles while visiting the Networking &amp; Opportunity Hub.</p></div></div>
-    <div class="slot"><span class="time">15:00 – 15:35</span><div><h3>Panel Discussion – Africa: "Powering Digital Innovation: Connecting Cameroon and Germany"</h3><p>How Cameroon's emerging technology ecosystem and Germany's innovation economy can collaborate through entrepreneurship, investment and diaspora networks.</p></div></div>
-    <div class="slot"><span class="time">15:35 – 16:10</span><div><h3>Fireside Conversation – "The India–Middle East Corridor: A New Engine of Global Growth"</h3><p>New trade and investment pathways between Europe, India and the Middle East – and how companies can participate in emerging growth ecosystems. Including audience Q&amp;A.</p></div></div>
+    <div class="slot"><span class="time">15:00 – 15:35</span><div><h3>Panel Discussion – Africa: "Powering Digital Innovation: Connecting Cameroon and Germany"</h3><p>How Cameroon's emerging technology ecosystem and Germany's innovation economy can collaborate through entrepreneurship, investment and diaspora networks.</p>
+      <!-- Speaker eintragen nach diesem Muster:
+      <div class="speakers">
+        <span class="spk"><span class="tbc">TBC</span>(Vorname Nachname, Rolle / Unternehmen)</span>
+      </div> -->
+      </div></div>
+    <div class="slot"><span class="time">15:35 – 16:10</span><div><h3>Fireside Conversation – "The India–Middle East Corridor: A New Engine of Global Growth"</h3><p>New trade and investment pathways between Europe, India and the Middle East – and how companies can participate in emerging growth ecosystems. Including audience Q&amp;A.</p>
+      <!-- Speaker eintragen nach diesem Muster:
+      <div class="speakers">
+        <span class="spk"><span class="tbc">TBC</span>(Vorname Nachname, Rolle / Unternehmen)</span>
+      </div> -->
+      </div></div>
     <div class="slot"><span class="time">16:10 – 16:55</span><div><h3>Break &amp; Networking Connections – "From Conversations to Collaboration"</h3><p>Facilitated matchmaking using participants' Global Opportunity Profiles, creating targeted introductions to investors, partners, customers, advisors and talent.</p></div></div>
     <div class="slot"><span class="time">16:55 – 17:15</span><div><h3>Closing Conversation – "Lead Beyond Borders: Turning Connections into Partnerships"</h3><p>Key takeaways, call to action and transition into the evening program.</p></div></div>
     <div class="slot"><span class="time">17:15 onwards</span><div><h3>Networking Reception &amp; Closing</h3><p>An evening networking experience with curated introductions based on your Opportunity Profile – connecting entrepreneurs, investors, SMEs, startups and ecosystem experts over drinks.</p></div></div>
@@ -276,6 +332,32 @@
   </div>
 </section>
 
+<section class="flyer" id="flyer">
+  <div class="wrap">
+    <span class="tag">Share</span>
+    <h2>Spread the word</h2>
+    <p class="lead">Know a founder, SME leader or investor who belongs in the room on 25 September? Download the summit flyer and pass it on.</p>
+    <div class="inner">
+      <a class="flyer-frame" href="sme-summit-2026-flyer.jpg" target="_blank" rel="noopener" aria-label="Open the SME International Business Summit 2026 flyer at full size">
+        <picture>
+          <source srcset="sme-summit-2026-flyer.webp" type="image/webp">
+          <img src="sme-summit-2026-flyer.jpg" width="1080" height="1350" loading="lazy" decoding="async"
+               alt="Flyer of the SME International Business Summit 2026 – 25th to 26th September 2026 at IHK Frankfurt, entry price €35, with the topics global networking, cross-border growth, international communities and trade &amp; investment.">
+        </picture>
+      </a>
+      <div>
+        <h3 style="color:var(--mint);font-size:1.05rem;font-weight:700;margin-bottom:8px">Be part of the global business movement</h3>
+        <p style="color:rgba(255,255,255,.85);font-size:.95rem">Forward the flyer by e-mail, post it in your company channels or share it with your chamber, association or community group. Every invitation brings another market into the room.</p>
+        <div class="flyer-actions">
+          <a class="btn" href="sme-summit-2026-flyer.jpg" download>Download flyer</a>
+          <a href="#register" style="font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.85rem;text-decoration:none">Get tickets →</a>
+        </div>
+        <p class="flyer-specs">JPG · 1080 × 1350 px · <strong>fits LinkedIn, Instagram and WhatsApp without cropping</strong>. Click the flyer to open it at full size.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="cta">
   <div class="wrap">
     <h2>Interested in sponsoring this summit?</h2>
@@ -289,6 +371,9 @@
     <span class="p">JCI<small>Junior Chamber International</small></span>
     <span class="p">Female Founders ✱ Alliance<small>Partner</small></span>
     <span class="p">Kompass Frankfurt<small>Partner</small></span>
+    <span class="p">Deutsche Cyberkom<small>Partner</small></span>
+    <span class="p">giz<small>Partner</small></span>
+    <span class="p">Mountain Hub<small>Partner</small></span>
   </div>
 </div>
 
@@ -298,6 +383,7 @@
     <span>
       <a href="sponsors.html">Sponsors</a> ·
       <a href="hotels.html">Hotels</a> ·
+      <a href="#flyer">Flyer</a> ·
       <a href="https://www.wj-frankfurt.de/" target="_blank" rel="noopener">Impressum</a> ·
       <a href="https://www.wj-frankfurt.de/" target="_blank" rel="noopener">Datenschutz</a> ·
       <a href="https://www.wj-frankfurt.de/?veranstaltung=98726" target="_blank" rel="noopener">Event bei WJ Frankfurt</a>
